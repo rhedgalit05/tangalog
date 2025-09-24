@@ -1,0 +1,16 @@
+.card {
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.card-header {
+  background: linear-gradient(45deg, #0d6efd, #3c5c85);
+}
+
+.list-group-item {
+  transition: background-color 0.2s ease;
+}
+
+.list-group-item:hover {
+  background-color: #f1f1f1;
+}

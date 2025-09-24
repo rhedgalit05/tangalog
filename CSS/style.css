@@ -1,0 +1,418 @@
+/*landing page*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Roboto', sans-serif;
+}
+
+body, html {
+  height: 100%;
+}
+
+.background {
+  background: white;
+  height: 20vh;
+  width: 100%;
+  position: relative;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a237e; /* deep blue */
+  padding: 15px 30px;
+}
+
+.navbar-left {
+  display: flex;
+  align-items: center;
+}
+
+.logo {
+  width: 50px;
+  height: 50px;
+  margin-right: 10px;
+}
+
+.school-name {
+  font-size: 22px;
+  font-weight: bold;
+  color: rgba(255, 255, 255, 0.9);
+}
+
+.navbar-right {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar-right li {
+  position: relative;
+}
+
+.navbar-right a {
+  text-decoration: none;
+  color: rgba(255, 255, 255, 0.9);
+  font-weight: 500;
+  padding: 8px 12px;
+  transition: background 0.3s;
+}
+
+.navbar-right a:hover {
+  background-color: #ffcc00; /* yellow */
+  color: #ffffff; 
+  border-radius: 5px;
+}
+
+.dropdown-menu {
+  display: none;
+  position: absolute;
+  background-color: white;
+  border: 1px solid #ccc;
+  list-style: none;
+  padding: 10px;
+  top: 35px;
+  z-index: 1000;
+}
+
+.dropdown-menu li {
+  margin: 5px 0;
+}
+
+.dropdown-menu a {
+  color: #003366;
+  padding: 5px 10px;
+  display: block;
+}
+
+.dropdown:hover .dropdown-menu {
+  display: block;
+}
+
+.center-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  text-align: center;
+  max-width: 700px;
+  padding: 20px;
+}
+
+.center-text h1 {
+  font-size: 64px;
+  font-weight: 900;
+  color: #ffcc00; /* Bright yellow */
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.4);
+  margin: 0;
+}
+
+.center-text h2 {
+  font-size: 50px;
+  font-weight: 800;
+  color: white;
+  margin: 10px 0;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.4);
+}
+
+.center-text h3 {
+  font-size: 22px;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: #ffcc00;
+  margin-top: 15px;
+  font-weight: 600;
+}
+
+.center-text p {
+  font-size: 20px;
+  font-style: italic;
+  color: white;
+  margin-top: 8px;
+  text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
+}
+
+.centered-logo-container {
+  text-align: center;
+  background-color: #0d47a1; /* deep blue background */
+  padding: 80px 20px;
+  color: white;
+  font-family: 'Roboto', sans-serif;
+}
+
+.ncst-logo {
+  width: 180px;
+  margin-bottom: 20px;
+}
+
+.school-name {
+  font-size: 28px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.school-quote {
+  font-size: 18px;
+  font-style: italic;
+  margin-bottom: 20px;
+}
+
+.inquire-btn {
+  background-color: #ffca28;
+  color: #0d47a1;
+  padding: 12px 25px;
+  text-decoration: none;
+  font-weight: bold;
+  border-radius: 6px;
+  transition: background-color 0.3s;
+}
+
+.inquire-btn:hover {
+  background-color: #ffc107;
+}
+
+
+.inquire-btn {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background-color: #0056b3; /* Deep NCST Blue */
+  border: 2px solid #ffcc00; /* NCST Yellow */
+  border-radius: 8px;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.inquire-btn:hover {
+  background-color: #ffcc00;
+  color: #0056b3;
+  border-color: white;
+  transform: scale(1.05);
+}
+
+/*1----2----3 style*/
+/* Progress bar styles */
+/* Ensure whole page has white background */
+.white-bg {
+  background-color: white;
+  color: black;
+  min-height: 100vh;
+}
+
+/* Step progress without background image */
+.plain-progress {
+  background-color: white;
+  width: 80%;
+  margin: 40px auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.plain-progress .step {
+  width: 40px;
+  height: 40px;
+  background: #ffcc00;
+  color: #003366;
+  border-radius: 50%;
+  text-align: center;
+  line-height: 40px;
+  font-weight: bold;
+  z-index: 2;
+}
+
+.plain-progress .line {
+  flex-grow: 1;
+  height: 5px;
+  background-color: #003366;
+  margin: 0 10px;
+}
+
+.progress-container {
+  background: url('../IMAGES/bg-ncst.webp') center center / cover no-repeat;
+  filter: blur(2px);
+  height: 50px;
+  position: relative;
+}
+
+.progress-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  backdrop-filter: blur(3px);
+  z-index: 2;
+}
+
+.progress-steps {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0 40px;
+  gap: 10px;
+}
+
+
+.step {
+  width: 35px;
+  height: 35px;
+  border-radius: 50%;
+  background-color: white;
+  color: black;
+  border: 2px solid #ccc;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-weight: bold;
+  font-size: 16px;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+.step.active {
+  background-color: yellow;
+  color: black;
+  border-color: #FFD700;
+}
+
+.line {
+  flex-grow: 1;
+  height: 4px;
+  background-color: #aaa;
+  margin: 0 10px;
+  width: 50px;
+}
+
+.line.active-line {
+  background-color: yellow;
+}
+
+/*online_app styles*/
+.application-section {
+  background-color: white;
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+}
+
+.application-section h2 {
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.application-section p {
+  font-size: 16px;
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+.student-type-box {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-top: 20px;
+  border-radius: 5px;
+}
+
+.question-label {
+  font-size: 16px;
+  color: #0d47a1;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.radio-box {
+  display: flex;
+  align-items: center;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  padding: 15px;
+  margin: 10px 0;
+  cursor: pointer;
+  transition: background 0.3s, border-color 0.3s;
+}
+
+.radio-box:hover {
+  background-color: #f9f9f9;
+  border-color: #0d47a1;
+}
+
+.radio-box input[type="radio"] {
+  margin-right: 10px;
+  transform: scale(1.2);
+}
+
+.radio-box span {
+  font-size: 16px;
+}
+
+.student-type-box {
+  width: 45%;
+  margin-right: auto;
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ✅ Button Styling */
+.next-btn {
+    background-color: #f9b233;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.next-btn:hover {
+    background-color: #d9981e;
+}
+
+/* Optional: Better input look */
+input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+/*back btn in step 2*/
+.back-btn {
+    background-color: #f9b233;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    text-decoration: none;
+}
+
+.back-btn:hover {
+    background-color: #d9981e;
+}
+
+/* Optional: Better input look */
+input[type="text"] {
+    padding: 10px;
+    width: 300px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
